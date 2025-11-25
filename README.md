@@ -1,4 +1,4 @@
-# VeritasOS 🔍
+# VeritasOS 
 ### Decentralized Reputation Layer for Trusted AI Agents
 
 
